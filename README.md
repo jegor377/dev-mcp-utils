@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/jegor377-mcp-dev-utils-badge.png)](https://mseep.ai/app/jegor377-mcp-dev-utils)
+
 # mcp-dev-utils
 
 A lightweight [Model Context Protocol](https://modelcontextprotocol.io/) server that exposes everyday developer utilities as MCP tools and resources.
